@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EvalOps local state
+.eval_cache/
+evals.db
+*.db

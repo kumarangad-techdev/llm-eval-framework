@@ -1,0 +1,1 @@
+{"id":"support-1","input":"A customer cannot log in. What should support do?","expected_output":"Verify account status, reset instructions, and escalation policy.","expected_tools":[],"tags":["support","dummy"],"metadata":{"source":"public dummy"}}

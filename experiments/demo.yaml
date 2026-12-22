@@ -1,0 +1,9 @@
+target:
+  type: python_callable
+dataset: datasets/docmind_qa.jsonl
+metrics:
+  - exact_match
+judge:
+  model_env: GEMINI_JUDGE_MODEL
+thresholds:
+  overall: 0.05
